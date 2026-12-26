@@ -60,3 +60,25 @@ footer p{margin:8px auto 0;font-size:15px;color:var(--soft)}
 .in-app :is(header,footer){display:none}
 .in-app nav{top:0}
 .in-app section{padding:32px 0}
+@font-face{font-family:"Starwood Sans JP";src:url(StarwoodSansJP-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Starwood Sans TC";src:url(StarwoodSansTC-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Starwood Sans SC";src:url(StarwoodSansSC-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Starwood Sans Latin";src:url(StarwoodSansLatin-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Starwood Sans Thai";src:url(StarwoodSansThai-Regular.woff2) format("woff2");font-display:swap}
+html:lang(ja) body,a[lang=ja]{font-family:"Starwood Sans JP","Hiragino Sans","Yu Gothic",sans-serif}
+html:lang(zh-TW) body,a[lang=zh-TW]{font-family:"Starwood Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+html:lang(zh-CN) body,a[lang=zh-CN]{font-family:"Starwood Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+html:lang(th) body,a[lang=th]{font-family:"Starwood Sans Thai","Starwood Sans Latin",sans-serif}
+html:is(:lang(es),:lang(fr),:lang(pt),:lang(it),:lang(de),:lang(id),:lang(vi)) body,a:is([lang=es],[lang=fr],[lang=pt-BR],[lang=it],[lang=de],[lang=id],[lang=vi]){font-family:"Starwood Sans Latin",system-ui,sans-serif}
+html:is(:lang(ja),:lang(zh)) body{word-break:normal;overflow-wrap:anywhere;line-break:strict}
+html:lang(ja) body{word-break:auto-phrase}
+html:lang(th) body{word-break:normal;line-height:1.85}
+html:lang(de) :is(h1,h2,h3,dt,p,li){hyphens:auto}
+.langs{border:0;margin-top:14px;max-width:560px}
+.langs summary{display:flex;align-items:center;gap:10px;width:max-content;min-height:48px;padding:0 4px;color:#fff8e1;font-size:18px;list-style:none}
+.langs summary::-webkit-details-marker{display:none}
+.langs summary::after{content:"";width:9px;height:9px;border:solid #fff8e1;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}
+.langs[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.langs div{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 16px}
+.langs a{display:flex;align-items:center;min-height:48px;padding:0 4px;color:#fff8e1}
+@media(min-width:760px){.ways.town{grid-template-columns:repeat(3,1fr)}}
