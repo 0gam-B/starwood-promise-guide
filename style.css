@@ -82,3 +82,10 @@ html:lang(de) :is(h1,h2,h3,dt,p,li){hyphens:auto}
 .langs div{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 16px}
 .langs a{display:flex;align-items:center;min-height:48px;padding:0 4px;color:#fff8e1}
 @media(min-width:760px){.ways.town{grid-template-columns:repeat(3,1fr)}}
+
+#walls .shot.wide{width:min(100%,820px);height:auto;margin:20px 0}
+#town .how{margin-top:28px}
+
+#machines .shot.wide{width:min(100%,560px);height:auto;margin:20px 0}
+.machines{margin:14px 0;padding-left:1.2em}
+.machines li{margin:6px 0}
