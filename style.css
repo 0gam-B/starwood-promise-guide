@@ -6,6 +6,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 "NanumSquar
 img{display:block;max-width:100%;height:auto}
 a{color:var(--leaf)}
 :focus-visible{outline:3px solid #c98b2b;outline-offset:3px}
+.mine{display:flex;justify-content:center;align-items:center;min-height:52px;padding:6px 20px;background:var(--honey);color:var(--bark);border-bottom:3px solid var(--bark);font:700 18px/1.4 system-ui,sans-serif;text-align:center}
 header{background:var(--forest);color:#fff8e1}
 .hero{width:100%;max-width:1024px;margin:0 auto}
 .top{max-width:960px;margin:0 auto;padding:24px 20px 30px}
